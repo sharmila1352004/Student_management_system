@@ -1,0 +1,17 @@
+{
+    "101": {
+        "name": "Sharmila",
+        "age": 22,
+        "marks": "87"
+    },
+    "102": {
+        "name": "Gayathri",
+        "age": 22,
+        "marks": 90
+    },
+    "103": {
+        "name": "Shashank A M",
+        "age": "23",
+        "marks": 85
+    }
+}
